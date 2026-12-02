@@ -145,26 +145,28 @@ export default function Footer() {
 
       {/* Copyright */}
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-xs text-slate-500 md:flex-row">
-        <p>
-          © {new Date().getFullYear()}{" "}
-          <span className="font-semibold text-yellow-500">
-            {siteInfo.name}
-          </span>
-          . All rights reserved.
-        </p>
+  <p>
+    © 2026{" "}
+    <span className="font-semibold text-yellow-500">
+      {siteInfo.name}
+    </span>
+    . All rights reserved.
+  </p>
 
-        <div className="flex items-center gap-2">
-          <span>Designed & Developed with care</span>
+  <div className="flex items-center gap-2">
+    <span>Designed & Developed with care</span>
 
-          <button
-            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="ml-3 flex items-center gap-2 rounded-lg border border-white/10 px-3 py-2 text-white transition hover:bg-yellow-500 hover:text-[#071426]"
-          >
-            <ArrowUp size={14} />
-            Top
-          </button>
-        </div>
-      </div>
+    <button
+      onClick={() =>
+        window.scrollTo({ top: 0, behavior: "smooth" })
+      }
+      className="ml-3 flex items-center gap-2 rounded-lg border border-white/10 px-3 py-2 text-white transition hover:bg-yellow-500 hover:text-[#071426]"
+    >
+      <ArrowUp size={14} />
+      Top
+    </button>
+  </div>
+</div>
     </footer>
   );
 }
