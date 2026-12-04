@@ -141,7 +141,7 @@ export default function Footer() {
             })}
           </div>
         </div>
-      </div>jjuju
+      </div>
 
       {/* Copyright */}
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-xs text-slate-500 md:flex-row">

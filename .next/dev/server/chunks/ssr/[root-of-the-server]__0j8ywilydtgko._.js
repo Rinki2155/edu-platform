@@ -851,139 +851,192 @@ const navigation = [
         href: "/about",
         children: [
             {
-                title: "Company Overview",
+                title: "About EduPlatform",
                 href: "/about"
             },
             {
-                title: "Our Story",
-                href: "/about/our-story"
-            },
-            {
-                title: "Our Mission & Vision",
+                title: "Our Vision & Mission",
                 href: "/about/mission-vision"
             },
             {
-                title: "Leadership Team",
-                href: "/about/leadership"
+                title: "Our Teaching Approach",
+                href: "/about/teaching-approach"
             },
             {
                 title: "Why Choose Us",
                 href: "/about/why-us"
+            },
+            {
+                title: "Our Instructors",
+                href: "/instructors"
             }
         ]
     },
     {
-        title: "Products",
-        href: "/products",
+        title: "Courses",
+        href: "/courses",
         children: [
             {
-                title: "Online Shopping",
-                href: "/products/online-shopping"
+                title: "All Courses",
+                href: "/courses"
             },
             {
-                title: "Health & Wellness",
-                href: "/products/health-wellness"
+                title: "Web Development",
+                href: "/courses/web-development",
+                description: "HTML, CSS, JavaScript, React and Next.js"
             },
             {
-                title: "FMCG Products",
-                href: "/products/fmcg"
+                title: "Programming",
+                href: "/courses/programming",
+                description: "C, C++, Java and Python"
             },
             {
-                title: "Gold Portfolios",
-                href: "/products/gold-portfolios"
+                title: "Frontend Development",
+                href: "/courses/frontend-development"
             },
             {
-                title: "Real Estate",
-                href: "/products/real-estate"
+                title: "Backend Development",
+                href: "/courses/backend-development"
             },
             {
-                title: "All Products",
-                href: "/products"
+                title: "Full Stack Development",
+                href: "/courses/full-stack-development"
+            },
+            {
+                title: "Database & SQL",
+                href: "/courses/database"
+            },
+            {
+                title: "Explore All Categories",
+                href: "/course-categories"
             }
         ]
     },
     {
-        title: "Services",
-        href: "/services",
+        title: "Master Classes",
+        href: "/master-classes",
         children: [
             {
-                title: "Mobile & DTH Recharge",
-                href: "/services/mobile-recharge"
+                title: "All Master Classes",
+                href: "/master-classes"
             },
             {
-                title: "FASTag Recharge",
-                href: "/services/fastag"
+                title: "Live Classes",
+                href: "/master-classes/live"
             },
             {
-                title: "Kundali & Astrology",
-                href: "/services/astrology"
+                title: "Upcoming Classes",
+                href: "/master-classes/upcoming"
             },
             {
-                title: "Flight Booking",
-                href: "/services/flight-booking"
+                title: "Recorded Classes",
+                href: "/master-classes/recorded"
             },
             {
-                title: "Hotel Booking",
-                href: "/services/hotel-booking"
-            },
-            {
-                title: "Bus Booking",
-                href: "/services/bus-booking"
-            },
-            {
-                title: "Holiday Packages",
-                href: "/services/holiday-packages"
-            },
-            {
-                title: "GST, ITR & TDS Filing",
-                href: "/services/tax-filing"
+                title: "Workshops",
+                href: "/master-classes/workshops"
             }
         ]
     },
     {
-        title: "Business Opportunity",
-        href: "/business-opportunity",
+        title: "Learning Resources",
+        href: "/resources",
         children: [
             {
-                title: "Become a Partner",
-                href: "/business-opportunity/partner"
+                title: "Study Materials",
+                href: "/resources/study-materials"
             },
             {
-                title: "Franchise Opportunity",
-                href: "/business-opportunity/franchise"
+                title: "Programming Notes",
+                href: "/resources/notes"
             },
             {
-                title: "Direct Selling",
-                href: "/business-opportunity/direct-selling"
+                title: "E-Books & PDFs",
+                href: "/resources/ebooks"
             },
             {
-                title: "Referral Program",
-                href: "/business-opportunity/referral"
+                title: "Practice Questions",
+                href: "/resources/practice"
+            },
+            {
+                title: "Coding Assignments",
+                href: "/resources/assignments"
+            },
+            {
+                title: "Projects",
+                href: "/resources/projects"
             }
         ]
     },
     {
-        title: "News & Events",
-        href: "/news-events",
+        title: "Tests & Exams",
+        href: "/exams",
         children: [
             {
-                title: "Latest News",
-                href: "/news-events/news"
+                title: "All Exams",
+                href: "/exams"
             },
             {
-                title: "Upcoming Events",
-                href: "/news-events/events"
+                title: "Online Tests",
+                href: "/exams/online-tests"
             },
             {
-                title: "Announcements",
-                href: "/news-events/announcements"
+                title: "Mock Tests",
+                href: "/exams/mock-tests"
+            },
+            {
+                title: "Programming Quizzes",
+                href: "/exams/quizzes"
+            },
+            {
+                title: "Assignments",
+                href: "/exams/assignments"
+            },
+            {
+                title: "My Results",
+                href: "/exams/results"
             }
         ]
     },
     {
-        title: "Gallery",
-        href: "/gallery"
+        title: "IT Services",
+        href: "/it-services",
+        children: [
+            {
+                title: "All IT Services",
+                href: "/it-services"
+            },
+            {
+                title: "Web Development",
+                href: "/it-services/web-development"
+            },
+            {
+                title: "App Development",
+                href: "/it-services/app-development"
+            },
+            {
+                title: "Software Development",
+                href: "/it-services/software-development"
+            },
+            {
+                title: "UI/UX Design",
+                href: "/it-services/ui-ux-design"
+            },
+            {
+                title: "Technical Consulting",
+                href: "/it-services/consulting"
+            }
+        ]
     },
+    // {
+    //   title: "Dashboard",
+    //   href: "/dashboard",
+    //   children: [
+    //     { title: "Student Dashboard", href: "/student/dashboard" },
+    //     { title: "Teacher Dashboard", href: "/teacher/dashboard" },
+    //     { title: "Admin Dashboard", href: "/admin/dashboard" },
+    //   ],
+    // },
     {
         title: "Contact Us",
         href: "/contact"
@@ -991,78 +1044,95 @@ const navigation = [
 ];
 const footerMenus = [
     {
-        title: "Products",
+        title: "Popular Courses",
         items: [
             {
-                title: "Online Shopping",
-                href: "/products/online-shopping"
+                title: "Web Development",
+                href: "/courses/web-development"
             },
             {
-                title: "Health & Wellness",
-                href: "/products/health-wellness"
+                title: "JavaScript",
+                href: "/courses/javascript"
             },
             {
-                title: "FMCG Products",
-                href: "/products/fmcg"
+                title: "React & Next.js",
+                href: "/courses/react-nextjs"
             },
             {
-                title: "Gold Portfolios",
-                href: "/products/gold-portfolios"
+                title: "Python Programming",
+                href: "/courses/python"
             },
             {
-                title: "Real Estate",
-                href: "/products/real-estate"
+                title: "Full Stack Development",
+                href: "/courses/full-stack-development"
             },
             {
-                title: "All Products",
-                href: "/products"
+                title: "All Courses",
+                href: "/courses"
             }
         ]
     },
     {
-        title: "Utility Services",
+        title: "Learning Resources",
         items: [
             {
-                title: "Mobile & DTH Recharge",
-                href: "/services/mobile-recharge"
+                title: "Study Materials",
+                href: "/resources/study-materials"
             },
             {
-                title: "FASTag Recharge",
-                href: "/services/fastag"
+                title: "Programming Notes",
+                href: "/resources/notes"
             },
             {
-                title: "Kundali & Astrology",
-                href: "/services/astrology"
+                title: "E-Books & PDFs",
+                href: "/resources/ebooks"
             },
             {
-                title: "Flight Booking",
-                href: "/services/flight-booking"
+                title: "Practice Questions",
+                href: "/resources/practice"
             },
             {
-                title: "Hotel Booking",
-                href: "/services/hotel-booking"
+                title: "Coding Assignments",
+                href: "/resources/assignments"
             },
             {
-                title: "Bus Booking",
-                href: "/services/bus-booking"
-            },
-            {
-                title: "Holiday Packages",
-                href: "/services/holiday-packages"
-            },
-            {
-                title: "GST, ITR & TDS Filing",
-                href: "/services/tax-filing"
+                title: "Projects",
+                href: "/resources/projects"
             }
         ]
     },
     {
-        title: "Company & Policies",
+        title: "Explore EduPlatform",
         items: [
             {
                 title: "About Us",
                 href: "/about"
             },
+            {
+                title: "Master Classes",
+                href: "/master-classes"
+            },
+            {
+                title: "Tests & Exams",
+                href: "/exams"
+            },
+            {
+                title: "Our Instructors",
+                href: "/instructors"
+            },
+            {
+                title: "IT Services",
+                href: "/it-services"
+            },
+            {
+                title: "Contact Us",
+                href: "/contact"
+            }
+        ]
+    },
+    {
+        title: "Policies",
+        items: [
             {
                 title: "Terms & Conditions",
                 href: "/terms"
@@ -1072,34 +1142,18 @@ const footerMenus = [
                 href: "/privacy-policy"
             },
             {
-                title: "Refund & Cancellation Policy",
+                title: "Refund Policy",
                 href: "/refund-policy"
             },
             {
-                title: "Earnings & Risk Disclaimer",
+                title: "Disclaimer",
                 href: "/disclaimer"
-            },
-            {
-                title: "KYC & AML Policy",
-                href: "/kyc-policy"
-            },
-            {
-                title: "Grievance Policy",
-                href: "/grievance-policy"
-            },
-            {
-                title: "Direct Seller Agreement",
-                href: "/direct-seller-agreement"
-            },
-            {
-                title: "Franchise Agreement",
-                href: "/franchise-agreement"
             }
         ]
     }
 ];
 const siteInfo = {
-    name: "Education",
+    name: "EduPlatform",
     tagline: "Learn. Grow. Achieve.",
     phone: "+91 9876543210",
     email: "contact@example.com",
