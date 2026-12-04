@@ -5,6 +5,7 @@ import "./globals.css";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 import HeroSection from "@/components/home/hero-section";
+import AuthModal from "@/components/auth/auth-modal";
 
 export const metadata: Metadata = {
   title: "EduPlatform - Learn and Grow",
@@ -23,6 +24,7 @@ export default function RootLayout({
 
         <main className="min-h-[60vh]">
           <HeroSection />
+          <AuthModal/>
           {children}
         </main>
 

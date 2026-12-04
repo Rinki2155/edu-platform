@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -95,7 +94,9 @@ export default function Header() {
       {/* Top Contact Bar */}
       <div className="hidden border-b border-white/10 bg-[#0a1425] lg:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2 text-xs text-slate-300">
-          <p className="text-yellow-400">{siteInfo.name} • {siteInfo.tagline}</p>
+          <p className="text-yellow-400">
+            {siteInfo.name} • {siteInfo.tagline}
+          </p>
 
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-2">
@@ -103,12 +104,18 @@ export default function Header() {
               {siteInfo.workingHours}
             </span>
 
-            <a href={`tel:${siteInfo.phone}`} className="flex items-center gap-2 hover:text-yellow-400">
+            <a
+              href={`tel:${siteInfo.phone}`}
+              className="flex items-center gap-2 hover:text-yellow-400"
+            >
               <Phone size={13} className="text-yellow-400" />
               {siteInfo.phone}
             </a>
 
-            <a href={`mailto:${siteInfo.email}`} className="flex items-center gap-2 hover:text-yellow-400">
+            <a
+              href={`mailto:${siteInfo.email}`}
+              className="flex items-center gap-2 hover:text-yellow-400"
+            >
               <Mail size={13} className="text-yellow-400" />
               {siteInfo.email}
             </a>
@@ -119,7 +126,6 @@ export default function Header() {
       {/* Main Navbar */}
       <div className="border-b border-white/10">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 md:px-6">
-
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 py-3">
             <div className="flex h-12 w-12 items-center justify-center rounded-full border border-yellow-500 bg-gradient-to-br from-yellow-300 to-yellow-700 text-lg font-bold text-[#071426]">
@@ -143,22 +149,25 @@ export default function Header() {
           </nav>
 
           {/* Auth Buttons */}
-          <div className="hidden items-center gap-3 lg:flex">
-            <Link
-              href="/login"
-              className="rounded-full border border-yellow-500/50 px-5 py-2 text-sm font-medium text-white transition hover:bg-yellow-500/10"
-            >
-              Login
-            </Link>
+<div className="hidden items-center gap-3 lg:flex">
+  <button
+    type="button"
+    onClick={() => window.dispatchEvent(new Event("open-login"))}
+    className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-yellow-400 to-amber-500 px-6 py-2.5 text-sm font-bold text-[#050D1B] shadow-lg shadow-yellow-500/20 transition-all duration-300 hover:-translate-y-0.5"
+  >
+    Login
+    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+  </button>
 
-            <Link
-              href="/register"
-              className="flex items-center gap-2 rounded-full bg-gradient-to-r from-yellow-400 to-yellow-600 px-5 py-2.5 text-sm font-bold text-[#071426] transition hover:brightness-110"
-            >
-              Register
-              <ArrowRight size={16} />
-            </Link>
-          </div>
+  <button
+    type="button"
+    onClick={() => window.dispatchEvent(new Event("open-register"))}
+    className="flex items-center gap-2 rounded-full border border-yellow-400 px-5 py-2.5 text-sm font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-[#071426]"
+  >
+    Register
+    <ArrowRight size={16} />
+  </button>
+</div>
 
           {/* Mobile Toggle */}
           <button
